@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+  <title>Ejemplo con CSS externo</title>
+  <!-- Enlazamos el archivo de estilos -->
+  
+</head>
+<body>
+  <header>
+    <h1>Bienvenido a playzone</h1>
+    <img src="plaayzone.png" alt="Logo PlayZone" class="logo">
+    <link rel="stylesheet" href="style.css">
+    <nav><nav class="navbar">
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <ul class="menu" id="menu">
+      <ul>
+        
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Sobre nosotros</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+    <main>
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Hola, bienvenidos a playzone y esta es nuestra página con HTML y CSS. Aquí encontraras informacion sobre nosotros y nuestro servicio.</p>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <p>Aquí mostrarémos avances, proyectos e ideas. </p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Si quieres comunicarte con nosotros puedes escribirme a <a href="mailto:correo@ejemplo.com">playzone.rewq2024@gmail.com</a>.</p>
+    </section>
+  </main>
+  </header>
+
+  <main>
+    <section id="¿que es playzone?">
+      <h2>¿Qué es playzone?</h2>
+      <p>playzone es un lugar donde podras venir a divertirte y a volver a sentir esa felicidad de cuando jugabas de pequeño reviviendo la nostalgia con consolas retro .</p>
+    </section>
+
+    <section>
+      <h2>Nuestro lema </h2>
+      <p>La mejor terapia es un buen juego.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 playzone </p>
+  </footer>
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
